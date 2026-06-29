@@ -2,11 +2,18 @@ const express = require("express");
 
 const app = express();
 
-app.use("/test", (req,res) => {
 
-    res.send("Working..!")
+app.get("/",(req,res) => {
+
+    res.send("Response sended properly!");
 
 });
+
+app.post("/test", (req,res) => {
+
+    res.send("Post was executed!");
+
+})
 
 app.use("/",(req,res) => {
 
@@ -15,10 +22,8 @@ app.use("/",(req,res) => {
 });
 
 
-
-
 app.listen(3000, () => {
 
-    console.log("Server started successfully!")
+    console.log("Server started successfully!");
 
 });
