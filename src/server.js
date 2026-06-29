@@ -5,7 +5,7 @@ const app = express();
 
 app.get("/",(req,res) => {
 
-    res.send("Response sended properly!");
+    res.send("Response sended properly!")
 
 });
 
